@@ -1,0 +1,32 @@
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local Streamlit/runtime files
+.streamlit/secrets.toml
+streamlit_smoke*.log
+
+# Packaged archive; exceeds GitHub's normal single-file limit
+traffic_sign_recognition.zip
+
+# Keep dataset folder structure, but do not commit the full training image set.
+# The trained model and sample images are committed for demo/inference.
+dataset/train/**
+!dataset/train/
+!dataset/train/*/
+!dataset/train/*/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
